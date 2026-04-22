@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Todo Pesca — mercado de pescado y tienda de pollo fresco. Productos, precios y contacto."
+    />
+    <title>Todo Pesca | Pescado y Pollo Fresco</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#inicio">Saltar al contenido</a>
+
+    <!-- Inline icon set (premium look, no dependencies) -->
+    <svg class="svg-sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-wave" viewBox="0 0 24 24">
+        <path
+          d="M3 14c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2v3c-2.5 0-2.5-2-5-2s-2.5 2-5 2-2.5-2-5-2-2.5 2-5 2-2.5-2-5-2v-3Z"
+          fill="currentColor"
+          opacity=".9"
+        />
+        <path
+          d="M3 9c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2v2c-2.5 0-2.5-2-5-2s-2.5 2-5 2-2.5-2-5-2-2.5 2-5 2-2.5-2-5-2V9Z"
+          fill="currentColor"
+          opacity=".55"
+        />
+      </symbol>
+      <symbol id="i-fish" viewBox="0 0 24 24">
+        <path
+          d="M20.5 12c-1.7-2.4-4.6-4-8-4-1 0-2 .1-3 .4L6 6 3 9l2.7 2.3c-.1.5-.2 1.1-.2 1.7s.1 1.2.2 1.7L3 17l3 3 3.5-2.4c1 .3 2 .4 3 .4 3.4 0 6.3-1.6 8-4Z"
+          fill="currentColor"
+        />
+        <circle cx="13.8" cy="10.4" r="1.1" fill="var(--bg)" />
+      </symbol>
+      <symbol id="i-chicken" viewBox="0 0 24 24">
+        <path
+          d="M8.2 12.2c.7-3 3.3-5.2 6.5-5.2 2.3 0 4.2 1.1 5.4 2.8.7 1 .7 2.4 0 3.4-1.2 1.7-3.1 2.8-5.4 2.8H14l-2.2 2.2-2.1-1.9 1.6-1.6h-1c-2.1 0-3.4-1.9-2.8-3.5Z"
+          fill="currentColor"
+        />
+        <path d="M18 7.1c.4-1 .1-2.2-.9-2.9-.6.5-.9 1.3-.8 2.1-.5-.1-1 .1-1.3.4.8.1 1.6.4 2.3.4.2 0 .4 0 .7 0Z" fill="currentColor" opacity=".9"/>
+      </symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24">
+        <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Z" fill="currentColor" opacity=".2"/>
+        <path d="M12 6a1 1 0 0 1 1 1v4.2l3 1.8a1 1 0 0 1-1 1.7l-3.5-2.1A1 1 0 0 1 11 12V7a1 1 0 0 1 1-1Z" fill="currentColor"/>
+      </symbol>
+      <symbol id="i-sparkle" viewBox="0 0 24 24">
+        <path d="M12 2l1.2 5.2L18 9l-4.8 1.8L12 16l-1.2-5.2L6 9l4.8-1.8L12 2Z" fill="currentColor"/>
+        <path d="M19 13l.7 3 2.3.9-2.3.9-.7 3-.7-3-2.3-.9 2.3-.9.7-3Z" fill="currentColor" opacity=".75"/>
+      </symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24">
+        <path d="M12 2a10 10 0 0 0-8.6 15.1L2.5 22l5-1.4A10 10 0 1 0 12 2Z" fill="currentColor" opacity=".2"/>
+        <path
+          d="M16.7 13.7c-.2-.1-1.3-.6-1.5-.7-.2-.1-.4-.1-.6.1-.2.2-.7.7-.9.9-.2.2-.3.2-.6.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.3 0-.5-.1-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-.9.8-.9 2s.9 2.3 1 2.5c.1.2 1.7 2.6 4.2 3.6 2.5 1 2.5.7 3 .7.5 0 1.6-.6 1.8-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.4-.3Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24">
+        <path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Z" fill="currentColor" opacity=".2"/>
+        <path d="M12 6.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Z" fill="currentColor"/>
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6L13 5Z" fill="currentColor"/>
+      </symbol>
+    </svg>
+
+    <header class="site-header" data-elevate>
+      <div class="container header-inner">
+        <a class="brand" href="#inicio" aria-label="Ir al inicio">
+          <span class="brand-mark" aria-hidden="true">TP</span>
+          <span class="brand-text">
+            <span class="brand-name">Todo Pesca</span>
+            <span class="brand-sub">Pescado y Pollo Fresco</span>
+          </span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="nav-toggle-lines" aria-hidden="true"></span>
+          <span class="sr-only">Abrir menú</span>
+        </button>
+
+        <nav id="site-nav" class="site-nav" aria-label="Navegación principal">
+          <a href="#nosotros">Nosotros</a>
+          <a href="#productos">Productos</a>
+          <a href="#precios">Precios</a>
+          <a href="#contacto" class="nav-cta">
+            <span>Contactar</span>
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="inicio">
+      <section class="hero" aria-label="Portada">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="#i-wave"></use></svg>
+              <span>Mercado local</span>
+            </p>
+            <h1>Todo Pesca</h1>
+            <p class="hero-slogan">Frescura del mar y calidad de granja, todos los días.</p>
+            <p class="hero-lead">
+              Venta de pescado y pollo fresco. Atención rápida, porciones al gusto y precios claros.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contacto">Pedir por WhatsApp</a>
+              <a class="btn btn-ghost" href="#precios">Ver precios</a>
+            </div>
+
+            <ul class="hero-badges" aria-label="Beneficios">
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-sparkle"></use></svg>
+                <span>Fileteado y limpio</span>
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+                <span>Pedidos para el día</span>
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-wave"></use></svg>
+                <span>Calidad garantizada</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero-card" role="group" aria-label="Información rápida">
+            <div class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>
+              </div>
+              <h2 class="card-title">Horario</h2>
+              <p class="card-text">
+                Lun–Sáb: 8:00–18:00<br />
+                Dom: 8:00–13:00
+              </p>
+            </div>
+            <div class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg class="icon" aria-hidden="true"><use href="#i-fish"></use></svg>
+              </div>
+              <h2 class="card-title">Especialidad</h2>
+              <p class="card-text">
+                Tilapia • Trucha • Camarones<br />
+                Pechuga • Muslo • Pollo entero
+              </p>
+            </div>
+            <div class="card card-accent">
+              <div class="card-icon" aria-hidden="true">
+                <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+              </div>
+              <h2 class="card-title">Pedido rápido</h2>
+              <p class="card-text">Escríbenos y te confirmamos disponibilidad y total.</p>
+              <a class="btn btn-primary btn-sm" href="#contacto">Abrir WhatsApp</a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-glow" aria-hidden="true"></div>
+      </section>
+
+      <section id="nosotros" class="section">
+        <div class="container section-grid">
+          <div class="section-copy">
+            <h2>Sobre nosotros</h2>
+            <p>
+              En <strong>Todo Pesca</strong> trabajamos con <strong>venta de pescado y pollo
+              fresco</strong> para que lleves a casa productos de excelente calidad.
+            </p>
+            <p>
+              Preparamos porciones a tu gusto (limpio, fileteado o en trozos) y te ayudamos a elegir
+              la mejor opción según tu receta.
+            </p>
+
+            <div class="feature-list" role="list">
+              <div class="feature" role="listitem">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg class="icon" aria-hidden="true"><use href="#i-sparkle"></use></svg>
+                </div>
+                <h3>Frescura</h3>
+                <p>Rotación diaria y manejo cuidadoso para mantener el mejor sabor.</p>
+              </div>
+              <div class="feature" role="listitem">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg class="icon" aria-hidden="true"><use href="#i-wave"></use></svg>
+                </div>
+                <h3>Atención</h3>
+                <p>Te orientamos en gramajes, cortes y tiempos de cocción.</p>
+              </div>
+              <div class="feature" role="listitem">
+                <div class="feature-icon" aria-hidden="true">
+                  <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+                </div>
+                <h3>Pedidos</h3>
+                <p>Reserva por WhatsApp y pasa a recoger sin espera.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="media">
+            <div class="media-panel">
+              <p class="media-kicker">Calidad visible</p>
+              <p class="media-title">Pescado y pollo seleccionados</p>
+              <p class="media-text">
+                Productos ideales para ceviche, sopas, frituras, parrilla y comidas del día a día.
+              </p>
+              <div class="media-stats" aria-label="Datos">
+                <div class="stat">
+                  <span class="stat-number">+10</span>
+                  <span class="stat-label">productos diarios</span>
+                </div>
+                <div class="stat">
+                  <span class="stat-number">100%</span>
+                  <span class="stat-label">fresco</span>
+                </div>
+                <div class="stat">
+                  <span class="stat-number">Rápido</span>
+                  <span class="stat-label">por WhatsApp</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="productos" class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <h2>Productos</h2>
+            <p>
+              Disponibilidad puede variar. Si buscas algo específico, escríbenos y te confirmamos al
+              momento.
+            </p>
+          </div>
+
+          <div class="cards-grid" role="list">
+            <article class="product" role="listitem" data-product="Tilapia">
+              <div class="product-top">
+                <div class="product-icon" aria-hidden="true">
+                  <svg class="icon" aria-hidden="true"><use href="#i-fish"></use></svg>
+                </div>
+                <span class="pill">Más pedido</span>
+              </div>
+              <h3>Tilapia</h3>
+              <p>Entera, limpia o fileteada.</p>
+            </article>
+            <article class="product" role="listitem" data-product="Trucha">
+              <div class="product-top">
+                <div class="product-icon" aria-hidden="true">
+                  <svg class="icon" aria-hidden="true"><use href="#i-fish"></use></svg>
+                </div>
+                <span class="pill">Premium</span>
+              </div>
+              <h3>Trucha</h3>
+              <p>Ideal para parrilla y horno.</p>
+            </article>
+            <article class="product" role="listitem" data-product="Camarones">
+              <div class="product-top">
+                <div class="product-icon" aria-hidden="true">
+                  <svg class="icon" aria-hidden="true"><use href="#i-fish"></use></svg>
+                </div>
+                <span class="pill">Mariscos</span>
+              </div>
+              <h3>Camarones</h3>
+              <p>Para coctel, arroz o empanizado.</p>
+            </article>
+            <article class="product" role="listitem" data-product="Pechuga">
+              <div class="product-top">
+                <div class="product-icon" aria-hidden="true">
+                  <svg class="icon" aria-hidden="true"><use href="#i-chicken"></use></svg>
+                </div>
+                <span class="pill">Pollo</span>
+              </div>
+              <h3>Pechuga</h3>
+              <p>Cortes limpios, lista para cocinar.</p>
+            </article>
+            <article class="product" role="listitem" data-product="Muslo">
+              <div class="product-top">
+                <div class="product-icon" aria-hidden="true">
+                  <svg class="icon" aria-hidden="true"><use href="#i-chicken"></use></svg>
+                </div>
+                <span class="pill">Pollo</span>
+              </div>
+              <h3>Muslo</h3>
+              <p>Jugoso, perfecto para guisos.</p>
+            </article>
+            <article class="product" role="listitem" data-product="Pollo entero">
+              <div class="product-top">
+                <div class="product-icon" aria-hidden="true">
+                  <svg class="icon" aria-hidden="true"><use href="#i-chicken"></use></svg>
+                </div>
+                <span class="pill">Familiar</span>
+              </div>
+              <h3>Pollo entero</h3>
+              <p>Entero o en presas.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="precios" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Precios</h2>
+            <p class="muted">
+              Tabla de ejemplo. Cambia los valores por los de tu tienda (por libra o por kilo).
+            </p>
+          </div>
+
+          <div class="table-wrap" role="region" aria-label="Tabla de precios" tabindex="0">
+            <table class="price-table">
+              <thead>
+                <tr>
+                  <th>Producto</th>
+                  <th>Presentación</th>
+                  <th>Precio</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Tilapia</td>
+                  <td>Entera / limpia</td>
+                  <td>$ —</td>
+                </tr>
+                <tr>
+                  <td>Trucha</td>
+                  <td>Entera / filete</td>
+                  <td>$ —</td>
+                </tr>
+                <tr>
+                  <td>Camarones</td>
+                  <td>Medianos</td>
+                  <td>$ —</td>
+                </tr>
+                <tr>
+                  <td>Pechuga</td>
+                  <td>Sin hueso</td>
+                  <td>$ —</td>
+                </tr>
+                <tr>
+                  <td>Muslo</td>
+                  <td>Con piel</td>
+                  <td>$ —</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="note">
+            <p>
+              Para confirmar el total exacto (peso y corte), pide por WhatsApp. Respondemos lo más
+              rápido posible.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="section section-alt">
+        <div class="container contact-grid">
+          <div class="contact-copy">
+            <h2>Contacto</h2>
+            <p>
+              ¿Quieres hacer un pedido o preguntar disponibilidad? Escríbenos y te atendemos.
+            </p>
+
+            <div class="contact-cards">
+              <div class="card">
+                <div class="card-icon" aria-hidden="true">
+                  <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+                </div>
+                <h3 class="card-title">WhatsApp</h3>
+                <p class="card-text">Toca el botón y envíanos tu pedido.</p>
+                <a
+                  class="btn btn-primary"
+                  data-whatsapp
+                  href="https://wa.me/0000000000?text=Hola%20Todo%20Pesca%2C%20quiero%20hacer%20un%20pedido."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Escribir por WhatsApp
+                </a>
+                <p class="hint">
+                  Cambia el número en el enlace: <code>wa.me/0000000000</code>
+                </p>
+              </div>
+
+              <div class="card">
+                <div class="card-icon" aria-hidden="true">
+                  <svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>
+                </div>
+                <h3 class="card-title">Ubicación</h3>
+                <p class="card-text">
+                  Dirección: <strong>Tu dirección aquí</strong><br />
+                  Referencia: (opcional)
+                </p>
+                <a
+                  class="btn btn-ghost"
+                  href="https://www.google.com/maps/search/?api=1&query=Todo%20Pesca"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Abrir en Maps
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-panel" aria-label="Panel de contacto">
+            <div class="panel">
+              <h3>Pedido recomendado</h3>
+              <ol class="steps">
+                <li>Escríbenos qué producto quieres (y cantidad).</li>
+                <li>Te confirmamos disponibilidad y precio.</li>
+                <li>Pasas a recoger o coordinamos entrega (si aplica).</li>
+              </ol>
+              <div class="panel-divider" aria-hidden="true"></div>
+              <p class="muted small">
+                Nota: Los precios pueden variar por temporada y tamaño del producto.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Todo Pesca. Todos los derechos reservados.</p>
+        <a class="to-top" href="#inicio">Volver arriba</a>
+      </div>
+    </footer>
+
+    <button class="fab" type="button" data-whatsapp-fab aria-label="Abrir WhatsApp">
+      WhatsApp
+    </button>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
